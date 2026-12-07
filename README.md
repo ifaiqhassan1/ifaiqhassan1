@@ -6,14 +6,15 @@ Focused on **computer vision research**, **web development**, **database managem
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Faiq%20Hassan-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faiq-hassan-)
 [![Email](https://img.shields.io/badge/Email-i.faiqhassan1%40gmail.com-444444?style=flat&logo=gmail&logoColor=white)](mailto:i.faiqhassan1@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ifaiqhassan1-181717?style=flat&logo=github&logoColor=white)](https://github.com/ifaiqhassan1)
-[![Research Paper](https://img.shields.io/badge/Paper-DOI%2010.5281%2Fzenodo.24392762-0b7285?style=flat)](https://doi.org/10.5281/zenodo.24392762)
+[![Paper 1](https://img.shields.io/badge/Paper%201-DOI%2010.5281%2Fzenodo.24392762-0b7285?style=flat)](https://doi.org/10.5281/zenodo.24392762)
+[![Paper 2](https://img.shields.io/badge/Paper%202-DOI%2010.5281%2Fzenodo.24626358-0b7285?style=flat)](https://doi.org/10.5281/zenodo.24626358)
 
 ---
 
 ## About Me
 
 - 🎓 Pursuing a **Master of Information Technology** (2025–2027) at Government College University Faisalabad (GCUF)
-- 🔬 Corresponding author on peer-reviewed **YOLO-based object detection** research
+- 🔬 Corresponding author on **2 peer-reviewed research papers** in **YOLO object detection** and **AI-driven adaptive Augmented Reality (AR)**
 - 💻 Experienced in **web technologies**, **database management systems**, **data analysis**, and **IT project coordination**
 - 🤝 Open to collaboration on **computer vision**, **web development**, and **applied AI research**
 
@@ -21,7 +22,7 @@ Focused on **computer vision research**, **web development**, **database managem
 
 ## Published Research
 
-### Automated Detection of Nocturnal Blue Tears Using YOLO12n and CutMix Data Augmentation
+### 1. Automated Detection of Nocturnal Blue Tears Using YOLO12n and CutMix Data Augmentation
 **Authors:** S. Nazeer, A. Qadeer, R. Saleem, S. Asghar, **F. Hassan\*** *(corresponding author)*  
 **Publication:** *Journal of Magnetism and Its Applications*, 2026, pp. 69–73 · [DOI: 10.5281/zenodo.24392762](https://doi.org/10.5281/zenodo.24392762)
 
@@ -36,6 +37,21 @@ Developed a lightweight one-class **YOLO12n** detector to identify faint, transi
 | **CutMix Gain (mAP@50)** | `+7.86 points` |
 | **Model Size** | `2.56M parameters` |
 
+### 2. AI-Driven Adaptive Augmented Reality for Intelligent Digital Retail Environments: An Integrated Framework and Performance Evaluation
+**Authors:** S. Nazeer, S. Asghar, A. Qadeer, B. Yaseen, **F. Hassan\*** *(corresponding author)*  
+**Publication:** *Paragraphs Environmental Design*, Vol. 4, Issue 4, September 2026, pp. 33–41 · [DOI: 10.5281/zenodo.24626358](https://doi.org/10.5281/zenodo.24626358)
+
+Consolidated an integrated AI–AR retail framework combining **YOLOv11** product detection, **Segment Anything Model (SAM)** segmentation, visual encoders (**ViT / ResNet-50 / EfficientNet / CLIP**), context-sensitive ML recommendations, and mobile AR visualization (**Unity 3D / AR Foundation / ARCore / ARKit**), evaluated across DeepFashion, Fashion-MNIST, an Amazon product subset, RPC, Stanford Online Products, and a 25,000-image custom retail collection (80:10:10 split).
+
+| Metric | Result |
+| :--- | :--- |
+| **Detection Accuracy (YOLOv11)** | `98.34%` *(97.81% mAP, 92.64% IoU; 98.01% in confusion-matrix check)* |
+| **Precision / Recall / F1** | `98.12% / 97.94% / 98.03%` |
+| **Recommendation (P@10 / R@10)** | `0.952 / 0.941` |
+| **Ranking Quality (NDCG / MRR)** | `0.958 / 0.949` |
+| **AR Performance** | `52 FPS` · `18 ms` latency · `16 ms` response |
+| **Reported User Satisfaction** | `96.5%` |
+
 ---
 
 ## Tech Stack & Focus Areas
@@ -49,7 +65,7 @@ Developed a lightweight one-class **YOLO12n** detector to identify faint, transi
 
 - **Web Development:** HTML5, CSS3, JavaScript, PHP
 - **Databases & Data:** SQL, MySQL, Data Analysis, Database Management Systems (DBMS)
-- **AI & Research:** YOLO object detection, CutMix data augmentation, model evaluation, technical writing
+- **AI & Research:** YOLO object detection (YOLOv11, YOLO12n), SAM segmentation, CutMix augmentation, recommendation systems, AR visualization, technical writing
 - **Operations & Project Skills:** IT project coordination, Google Ads, e-commerce operations, client communication
 
 ---
@@ -57,6 +73,7 @@ Developed a lightweight one-class **YOLO12n** detector to identify faint, transi
 ## Featured Work
 
 - **[Nocturnal Blue Tears Detection](https://doi.org/10.5281/zenodo.24392762)** — One-class YOLO12n + CutMix pipeline achieving 95.09% mAP@50 on the BT3.8k coastal bioluminescence dataset.
+- **[AI-Driven Adaptive AR for Digital Retail](https://doi.org/10.5281/zenodo.24626358)** — Integrated YOLOv11, SAM segmentation, context-aware recommendations (NDCG 0.958), and Unity/AR Foundation visualization (52 FPS).
 - **[Online Voting System](https://github.com/ifaiqhassan1/online-voting-system)** — Final-year project (graded **A**, presented individually): secure web-based voting platform supporting CNIC/username authentication and overseas voting, built with HTML, CSS, PHP, and MySQL. Served as Project Presenter, Research & Documentation lead (workflow presentation, feature demo, report, and slides).
 
 ---
